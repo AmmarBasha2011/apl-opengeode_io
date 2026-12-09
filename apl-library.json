@@ -1,20 +1,20 @@
 {
-  "name": "opengeode_io",
-  "package": "OpenGeode-IO",
-  "version": "1.0.0",
-  "title": "مكتبة opengeode_io — مكتبة opengeode_io للغة APL للغة APL",
-  "description": "مكتبة opengeode_io للغة APL. كلمات عربية للغة APL تلف حزمة opengeode_io.",
-  "entry": "opengeode_io_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "OpenGeode-IO"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opengeode_io"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opengeode_io"
+ "name": "opengeode_io",
+ "package": "OpenGeode-IO",
+ "version": "1.0.0",
+ "title": "مكتبة opengeode_io للغة APL",
+ "description": "مكتبة opengeode_io للغة APL. كلمات عربية للغة APL تلف حزمة opengeode_io.",
+ "entry": "opengeode_io_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "OpenGeode-IO"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opengeode_io"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opengeode_io"
 }
